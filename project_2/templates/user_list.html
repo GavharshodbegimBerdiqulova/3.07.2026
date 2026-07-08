@@ -1,0 +1,16 @@
+<h1>Foydalanuvchilar</h1>
+
+{% for user in users %}
+    <h3>{{ user.first_name }} {{ user.last_name }}</h3>
+    <p>Email: {{ user.email }}</p>
+    <p>Telefon: {{ user.phone }}</p>
+    <p>Yosh: {{ user.age }}</p>
+    <p>Holati:
+        {% if user.is_active %}
+            Active
+        {% else %}
+            Active emas
+        {% endif %}
+    </p>
+    <hr>
+{% endfor %}
