@@ -1,0 +1,15 @@
+<title> Add book </title>
+<h1> Kitob qo'shish </h1><br>
+
+<form method = 'POST'>
+    {% csrf_token %}
+<input placeholder = 'nomi' name = 'title' type = 'text'><br><br>
+<input placeholder = 'muallifi' name = 'author' type = 'text'><br><br>
+<input placeholder = 'narxi' name = 'price' type = 'number'><br><br>
+<input placeholder = 'description' name = 'description' type = 'text'><br><br>
+<input placeholder = "nashr sanasi" name = "published_date" type = "date"><br><br>
+<input placeholder = 'janri' name = 'genre' type = 'text'>
+
+<button type = 'submit' > Save </button>
+</form>
+
