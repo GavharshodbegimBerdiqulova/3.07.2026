@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Drug List</title>
+</head>
+<body>
+
+<h1>Dorilar ro'yxati</h1>
+
+{% for drug in drugs %}
+
+    <h3>{{ drug.name }}</h3>
+
+    <p><b>Narxi:</b> {{ drug.price }} so'm</p>
+
+    <p><b>Soni:</b> {{ drug.quantity }}</p>
+
+    <p><b>Yaroqlilik muddati:</b> {{ drug.expiry_date }}</p>
+
+    <p><b>Tavsifi:</b> {{ drug.desc }}</p>
+
+    <hr>
+
+{% endfor %}
+
+</body>
+</html>
